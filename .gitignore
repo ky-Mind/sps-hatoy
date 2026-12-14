@@ -1,0 +1,21 @@
+# dependensi dan hasil build
+node_modules/
+android/build/
+android/app/build/
+android/.gradle/
+android/app/src/main/assets/www/
+.cloudflare/
+server/.cloudflare/
+dist/
+
+# rahasia penandatangan APK dan setelan lokal (jangan pernah di-commit)
+*.jks
+*.keystore
+keystore.properties
+local.properties
+.dev.vars*
+.env*
+
+# file APK dibagikan lewat Telegram / GitHub Releases, bukan di repo
+rilis-apk/
+*.apk

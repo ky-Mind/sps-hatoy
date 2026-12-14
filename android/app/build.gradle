@@ -1,0 +1,43 @@
+/* SPS Hatoy untuk Android (aplikasi asli).
+   Tampilan aplikasi dibundel di dalam APK (assets/www) dan dibuka di WebView milik aplikasi.
+   Login Google memakai Google Identity (AuthorizationClient) bawaan Android, lalu token dipakai halaman untuk Google Drive.
+   File Word/Excel/PDF disimpan ke folder Download lewat jembatan "Asli" (MainActivity). */
+plugins { id 'com.android.application' }
+
+def ks = new Properties()
+def ksFile = rootProject.file('keystore.properties')
+if (ksFile.exists()) ks.load(new FileInputStream(ksFile))
+
+android {
+    namespace 'com.spshatoy.app'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.spshatoy.app'
+        minSdk 26
+        targetSdk 36
+        versionCode 8
+        versionName '1.4.1'
+    }
+    signingConfigs {
+        rilis {
+            if (ksFile.exists()) {
+                storeFile rootProject.file(ks['storeFile'])
+                storePassword ks['storePassword']
+                keyAlias ks['keyAlias']
+                keyPassword ks['keyPassword']
+            }
+        }
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.rilis }
+        debug { signingConfig signingConfigs.rilis }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+    implementation 'androidx.core:core:1.13.0'
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')  // samakan versi kotlin-stdlib
+    implementation 'com.google.android.gms:play-services-auth:21.3.0'
+}

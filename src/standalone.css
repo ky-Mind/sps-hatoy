@@ -1,0 +1,33 @@
+/* ---------- versi mandiri ---------- */
+.dot{width:8px;height:8px;border-radius:50%;background:#2e9e5b;flex:none;display:inline-block}
+.dot.warn{background:#e08a00}
+body.gated>header,body.gated>main,body.gated>.toPrev,body.gated>.bnav{display:none!important}
+body.gated{padding:0!important}
+#gate{min-height:100dvh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 80% 0%,color-mix(in srgb,var(--sun) 55%,transparent),transparent 55%),var(--bg)}
+.gbox{width:min(460px,100%);background:var(--card);border:1px solid var(--line);border-radius:28px;padding:32px 28px;box-shadow:var(--sh2);display:grid;gap:14px;text-align:center;justify-items:center}
+.gbox img{border-radius:50%;box-shadow:var(--sh);background:#fff}
+.gbox h1{font-size:34px}
+.gbox .lead{margin:0;color:var(--mute);font-weight:500}
+.gbtn{width:100%;display:flex;gap:12px;align-items:center;justify-content:center;background:#fff;color:#1f1f1f;border:1px solid #747775;border-radius:99px;min-height:54px;font-size:17px;font-weight:600;font-family:Roboto,"Plus Jakarta Sans",sans-serif;margin-top:8px}
+.gbtn:hover{background:#f6f8fc}
+.glink{background:transparent;color:var(--blue);font-weight:700}
+.gfeat{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:10px;text-align:left;font-size:15px;color:var(--mute)}
+.gfeat li{background:var(--bg);border-radius:14px;padding:12px 14px}
+.gfeat b{color:var(--ink)}
+.gsmall{font-size:13px;color:var(--mute);margin:0}
+/* layar pilih sekolah */
+.gwarn{margin:0;background:#fff1d6;color:#8a5a00;border-radius:14px;padding:10px 14px;font-weight:600;font-size:14.5px}
+.gopt{width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;gap:10px}
+.gopt>b{font-size:17px}.gopt p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.5}
+.gopt .kl{display:grid;gap:5px;font-weight:700;font-size:14px}
+.gopt button{min-height:48px}
+/* anggota & riwayat */
+.memadd{display:grid;gap:12px;background:var(--soft);border-radius:18px;padding:16px;margin-bottom:8px}
+.memadd b{font-size:17px}.memadd .kl{display:grid;gap:5px;font-weight:700;font-size:14px}.memadd .kl input,.memadd .kl select{font-weight:400}
+.memadd small{color:var(--mute);line-height:1.5}.memadd button{min-height:48px}
+.mem{padding:12px 0;border-top:1px solid var(--line);display:grid;gap:10px}
+.mrow,.logi{display:flex;align-items:center;gap:12px}
+.mt{flex:1;min-width:0;display:grid;gap:2px}.mt b{font-size:15.5px}.mt small{color:var(--mute);font-size:13.5px;overflow-wrap:anywhere}
+.mact{display:flex;gap:8px;justify-content:flex-end}.mact button{min-height:40px;padding:0 14px}
+.logd{margin:16px 0 6px;font-size:14px;color:var(--mute);font-weight:800}
+.logi{padding:9px 0;border-top:1px solid var(--line)}
